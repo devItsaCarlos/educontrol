@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "365576266964",
+    "project_id": "educontrol-91006",
+    "storage_bucket": "educontrol-91006.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:365576266964:android:557470e943e93b10068741",
+        "android_client_info": {
+          "package_name": "com.carlosdev.educontrol"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDirlSRxo1AeZLoye4Y5PGRyTjEb0aUYcY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

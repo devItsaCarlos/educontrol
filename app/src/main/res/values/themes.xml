@@ -1,0 +1,20 @@
+<resources>
+
+    <style name="Base.Theme.EduControl" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">@color/tebaev_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="colorPrimaryContainer">#FADADD</item>
+        <item name="colorOnPrimaryContainer">@color/tebaev_primary_dark</item>
+
+        <item name="colorSecondary">@color/tebaev_secondary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/black</item>
+
+    </style>
+
+    <style name="Theme.EduControl" parent="Base.Theme.EduControl" />
+
+</resources>

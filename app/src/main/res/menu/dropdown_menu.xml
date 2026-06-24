@@ -1,0 +1,28 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_ajustes"
+        android:title="Ajustes"
+        android:icon="@drawable/ic_settings"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_noticias"
+        android:title="Noticias"
+        android:icon="@drawable/ic_report"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_archivos"
+        android:title="Recursos"
+        android:icon="@drawable/ic_folder"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_datos_plantel"
+        android:title="Datos del plantel"
+        android:icon="@drawable/ic_school"
+        app:showAsAction="never" />
+
+</menu>

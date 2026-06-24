@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="tebaev_primary">#B8163B</color>
+    <color name="tebaev_primary_dark">#851339</color>
+
+
+    <color name="tebaev_secondary">#B98649</color>
+    <color name="tebaev_secondary_light">#C79E6D</color>
+
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+</resources>

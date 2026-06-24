@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/grupo_1A"
+        android:title="1° A"/>
+
+    <item
+        android:id="@+id/grupo_2A"
+        android:title="2° A"/>
+
+    <item
+        android:id="@+id/grupo_3A"
+        android:title="3° A"/>
+
+    <item
+        android:id="@+id/grupo_4A"
+        android:title="4° A"/>
+
+    <item
+        android:id="@+id/grupo_5A"
+        android:title="5° A"/>
+
+    <item
+        android:id="@+id/grupo_6A"
+        android:title="6° A"/>
+
+</menu>

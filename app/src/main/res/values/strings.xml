@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">EduControl</string>
+    <string name="login_title">Iniciar Sesión</string>
+    <string name="email_hint">Correo electrónico</string>
+    <string name="password_hint">Contraseña</string>
+    <string name="login_button">Ingresar</string>
+    <string name="register_text">¿No tienes cuenta? Regístrate</string>
+    <string name="footer_text">Sistema de Gestión Escolar</string>
+    <string name="calificaciones">Calificaciones</string>
+    <string name="alumnos">Alumnos</string>
+    <string name="elegir_grupo">Grupos</string>
+    <string name="forgot_password">¿Olvidaste tu contraseña?</string>
+    <string name="dashboard_grupo_label">Grupo activo</string>
+    <string name="dashboard_promedio_format">Promedio: %1$.1f</string>
+    <string name="dashboard_alumnos_format">%1$d alumnos</string>
+    <string name="eliminar_asignatura">Eliminar asignatura</string>
+</resources>
